@@ -96,7 +96,7 @@ flowchart LR
 | **HackerOne** | [hackerone.com/0xrynn](https://hackerone.com/0xrynn) |
 | **Bugcrowd** | [bugcrowd.com/0xrynn](https://bugcrowd.com/0xrynn) |
 | **Intigriti** | [app.intigriti.com/profile/0xrynn](https://app.intigriti.com/profile/0xrynn) |
-| **RedStorm** | [redstorm.io](https://www.redstorm.io) |
+| **RedStorm** | [redstorm.io](https://www.redstorm.io/views/f0f3f9af6107be59a914a0569ca5382900df01e3d3b53dbce836ec14591306764f98) |
 
 ## 📂 Featured Project
 
